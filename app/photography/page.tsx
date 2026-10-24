@@ -1,0 +1,3 @@
+import {oldPages} from '../../lib/content';
+export const metadata={alternates:{canonical:'https://jeffbrines.com/photography/'},title:'Photography',description:'Photographs by Jeff Brines.'};
+export default function Photography(){const photo=oldPages.find(p=>p.path==='/photography/');return <main id="main" className="section-shell"><div className="page-intro"><span className="eyebrow">FROM THE ARCHIVE</span><h1>Photography<span className="blue">.</span></h1><p>Photographs from time spent biking, skiing, and traveling.</p></div><div className="photo-gallery prose" dangerouslySetInnerHTML={{__html:photo?.html||''}}/><p className="photo-signoff">More photos: <a href="https://www.instagram.com/jeffbrines/">@jeffbrines ↗</a></p></main>;}

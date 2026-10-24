@@ -1,0 +1,1 @@
+export default function NotFound(){return <main id="main" className="section-shell contact-page"><span className="eyebrow">404 / OFF THE MAP</span><h1>Wrong turn.<br/><em>Good view.</em></h1><p>This page isn't here. Let's get you back to the trail.</p><a className="button" href="/writing/">Explore the writing ↗</a></main>;}
