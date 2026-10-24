@@ -15,5 +15,5 @@ export const dynamicParams=false;
 export async function generateStaticParams(){
  const reserved=new Set(['/','/about/','/contact/','/projects/','/writing/','/photography/']);
  const paths=new Set([...(await getPosts()).map(p=>p.path),...oldPages.map(p=>p.path)]);
- return [...paths].filter(path=>!reserved.has(path)&&!aliases[path]).map(path=>({slug:path.split('/').filter(Boolean)}));
+ return [...paths].filter(path=>!reserved.has(path)&&!aliases[path]).map(path=>({slug:path.split('/').filter(Boolean).map(decodeURIComponent)}));
 }

@@ -1,0 +1,11 @@
+import {readFileSync} from 'node:fs';
+import {mergePosts} from '../lib/feed.mjs';
+const root=process.argv[2]||'http://127.0.0.1:5173';
+const read=name=>JSON.parse(readFileSync('content/'+name+'.json','utf8'));
+const wp=read('wordpress'),sub=read('substack'),manual=read('manual');
+const posts=mergePosts(mergePosts(wp.posts,sub.posts),manual.posts);
+const paths=[...new Set([...posts.map(p=>p.path),...Object.keys(read('legacy-media')),...Object.keys(read('legacy-ids')).map(id=>'/?p='+id),'/','/about/','/projects/','/contact/','/writing/','/photography/','/feed','/feed.xml','/sitemap.xml','/page/2/'])];
+let next=0;const errors=[];
+await Promise.all(Array.from({length:8},async()=>{while(next<paths.length){const path=paths[next++];try{const response=await fetch(new URL(path,root),{method:'HEAD',signal:AbortSignal.timeout(15000)});if(response.status!==200)errors.push({path,status:response.status});}catch(error){errors.push({path,error:error.message});}}}));
+console.log(JSON.stringify({checked:paths.length,errors}));
+if(errors.length)process.exitCode=1;
