@@ -20,4 +20,4 @@ The source lives in this directory. This is the production Next.js site for Verc
 5. Inspect affected pages, narrow phone layouts, and linked images. Never claim the live custom domain moved until DNS and HTTPS have been verified.
 
 ## Automatic imports
-The hourly GitHub Actions workflow imports full public Substack articles and local media. It commits only changed content after validation, then triggers the Vercel deploy hook. Failures preserve the last successful deployment. Paid previews are reported, never substituted for existing full articles. Never put deploy-hook URLs, tokens, SQL backups, or original WordPress archives in this repository.
+The hourly GitHub Actions workflow imports full public Substack articles through the authenticated Vercel RSS relay, plus local media. It commits only changed content after validation, then triggers the Vercel deploy hook. Failures preserve the last successful deployment. Paid previews are reported, never substituted for existing full articles. Never put deploy-hook URLs, tokens, SQL backups, or original WordPress archives in this repository.

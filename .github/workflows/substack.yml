@@ -22,6 +22,9 @@ jobs:
           cache: npm
       - run: npm ci --no-audit --no-fund
       - run: npm run sync
+        env:
+          SUBSTACK_FEED_RELAY: https://jeffbrines-site.vercel.app/api/substack-feed/
+          SUBSTACK_SYNC_TOKEN: ${{ secrets.SUBSTACK_SYNC_TOKEN }}
       - run: npm run check && npm test
       - name: Commit imported content
         id: content
