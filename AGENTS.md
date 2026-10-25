@@ -21,3 +21,54 @@ The source lives in this directory. This is the production Next.js site for Verc
 
 ## Automatic imports
 The hourly GitHub Actions workflow imports full public Substack articles through the authenticated Vercel RSS relay, plus local media. It commits only changed content after validation, then triggers the Vercel deploy hook. Failures preserve the last successful deployment. Paid previews are reported, never substituted for existing full articles. Never put deploy-hook URLs, tokens, SQL backups, or original WordPress archives in this repository.
+
+## Newswire section
+
+The Jeff Brines Outdoor Pulse Newswire (`/newswire/`) is a business-wire style feed of daily bike, ski/snow, and outdoor industry news briefs, plus weekly deep dives on Mondays.
+
+### Publishing interface
+To publish a new post: add one markdown file to `content/newswire/`, commit, push to `main`. No other edits required — the site rebuilds automatically via Vercel.
+
+### File naming
+```
+content/newswire/YYYY-MM-DD-daily.md   — Daily news brief
+content/newswire/YYYY-MM-DD-weekly.md  — Weekly deep dive (Mondays)
+```
+
+### Frontmatter format
+```yaml
+---
+title: "Your Post Title Here"
+date: 2026-10-26
+type: daily
+summary: "Optional summary for listings (max ~200 chars)."
+---
+```
+
+Required fields: `title`, `date` (YYYY-MM-DD), `type` (daily or weekly).
+Optional: `summary` (auto-generated from body if omitted).
+
+### Body format
+Standard markdown: headings, bold, italic, links, lists, tables, blockquotes, images. External links open in new tabs with `rel="noopener noreferrer"` automatically.
+
+### Validation
+- Malformed posts are skipped with a warning — they won't break the site but won't appear.
+- Run `npm run check` locally to validate before pushing.
+- Invalid filenames, missing frontmatter fields, or unsafe HTML cause validation failures.
+
+### Pages
+- Index: `/newswire/` (newest first, date, title, summary, type badge)
+- Posts: `/newswire/YYYY-MM-DD-daily/` or `/newswire/YYYY-MM-DD-weekly/`
+- RSS: `/newswire/feed.xml`
+
+See `content/newswire/README.md` for complete documentation and examples.
+
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
