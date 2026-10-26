@@ -1,8 +1,16 @@
 import {projects} from '../../lib/projects';
+import {ProjectPreview} from './project-preview';
 
 export function ProjectGallery(){
- return <div className="project-gallery">{projects.map(project=><a className="project-entry" href={project.url} target="_blank" rel="noreferrer" key={project.name}>
-  <div className="project-entry-title"><h3>{project.name}</h3><span className="project-open" aria-hidden="true">↗</span></div>
-  <span className="eyebrow">{project.type}</span><p>{project.description}</p>
- </a>)}</div>;
+ return <div className="work-showcase">
+  <article className="featured-project">
+   <div className="feature-copy"><span className="eyebrow">01 / BUSINESS SOFTWARE · BETA</span><h3>Jambr</h3><p className="feature-summary">The business of building,<br/>in one place.</p><p>Bids, budgets, schedules, and documents belong together. I built Jambr to give general contractors one system for running the job and keeping track of the money.</p><dl className="project-facts"><div><dt>My work</dt><dd>Product, software, and AI integration</dd></div><div><dt>In use</dt><dd>In beta; the operational backbone for several construction firms.</dd></div></dl><a className="project-link" href="https://www.jambr.co/" target="_blank" rel="noreferrer">Explore Jambr <span aria-hidden="true">↗</span></a></div>
+   <ProjectPreview name="Jambr" screens={[{label:'Overview',src:'/media/projects/jambr/overview.webp',alt:'Jambr project overview with budget, morning brief, pending work, and schedule.'},{label:'Budget',src:'/media/projects/jambr/budget.webp',alt:'Jambr budget organized by construction phase, with estimate, forecast, billed amounts, and job status.'}]} caption="A real build in Victor, Idaho. Public product screenshots; financial figures are scaled."/>
+  </article>
+  <article className="featured-project feature-atlas">
+   <div className="feature-copy"><span className="eyebrow">02 / PERSONAL SOFTWARE</span><h3>Atlas</h3><p className="feature-summary">An idea before departure.<br/>Working by the airport.</p><p>I wanted my mom to follow our trip to Italy. I built a native iOS app, a web app, and an MCP server to connect our route, photos, and trip context.</p><dl className="project-facts"><div><dt>My work</dt><dd>Native app, web app, and MCP server</dd></div><div><dt>The result</dt><dd>A working first version in hours, refined on the trip.</dd></div></dl><div className="project-actions"><a className="project-link" href="https://atlas.jeffbrines.com" target="_blank" rel="noreferrer">Open Atlas <span aria-hidden="true">↗</span></a><a className="project-link secondary" href="/writing/jit-software-atlas/">Read the build story <span aria-hidden="true">↗</span></a></div></div>
+   <ProjectPreview name="Atlas" screens={[{label:'Route',src:'/media/manual/jit-software-atlas/atlas-overview.jpg',alt:'Atlas travel journal showing the Italy route, trip distances, and photos on a map.'},{label:'Photos',src:'/media/manual/jit-software-atlas/atlas-photo-gallery.jpg',alt:'Atlas photo gallery filtered to October 15 on the Amalfi Coast.'}]} caption="The current app, after improvements made during the trip."/>
+  </article>
+  <div className="technical-work"><div className="technical-intro"><span className="eyebrow">FINANCE & APPLIED AI</span><h3>Under the hood.</h3><p>Tools for financial work and measuring what AI actually does.</p></div><div className="technical-projects">{projects.filter(p=>p.name==='openfpa'||p.name==='benchrail').map(project=><a className="technical-project" href={project.url} target="_blank" rel="noreferrer" key={project.name}><div><h4>{project.name}</h4><span aria-hidden="true">↗</span></div><p>{project.description}</p><span className="project-source">View on GitHub</span></a>)}</div></div>
+ </div>;
 }

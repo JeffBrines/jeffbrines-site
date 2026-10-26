@@ -1,6 +1,7 @@
 import type {Metadata} from 'next';
 import './globals.css';
 import './portfolio.css';
+import './refinement.css';
 import {SocialLinks} from '../components/portfolio/social-links';
 import {Header} from './ui';
 import {getPosts,summarize} from '../lib/content';

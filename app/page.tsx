@@ -6,11 +6,9 @@ export default async function Home(){
  const posts=(await getPosts()).slice(0,3).map(summarize);
  return <main id="main" className="portfolio-home">
   <section className="portfolio-hero">
-   <div><span className="eyebrow intro-eyebrow">SOFTWARE / APPLIED AI / BUSINESS OPERATIONS</span><h1 className="hero-name">Jeff Brines<span aria-hidden="true">.</span></h1><p className="intro-location mono">TETON VALLEY, IDAHO</p></div>
-   <div className="intro-copy"><p className="intro-description">I build software and AI systems that improve how companies operate.</p>
-    <p className="intro-detail">Through <a href="https://guiderail.io">GuideRail</a>, I work with companies to understand their business, identify what needs to change, and build the systems to make it happen. Often, that means replacing expensive SaaS tools and spreadsheet sprawl with software built around how the company actually works.</p>
-    <div className="intro-links"><a href="#work" className="primary-action">Selected work <span aria-hidden="true">↓</span></a><a href="/about/" className="text-action">Experience & résumé <span aria-hidden="true">↗</span></a><a href="/contact/" className="text-action">Get in touch <span aria-hidden="true">↗</span></a></div>
-   </div>
+   <div className="hero-heading"><span className="eyebrow intro-eyebrow">JEFF BRINES / SOFTWARE & APPLIED AI</span><h1>I build software<br/>that makes businesses<br/><em>work better.</em></h1></div>
+   <div className="intro-copy"><p className="intro-description">Business judgment.<br/>Direct implementation.</p><p className="intro-detail">Through <a href="https://guiderail.io">GuideRail</a>, I build custom software and AI systems around how a company actually works—often replacing expensive SaaS tools and spreadsheet sprawl.</p><div className="intro-links"><a href="#work" className="primary-action">See the work <span aria-hidden="true">↓</span></a><a href="/contact/" className="text-action">Get in touch <span aria-hidden="true">↗</span></a></div></div>
+   <div className="experience-strip" aria-label="Selected experience"><div><strong>20+ products</strong><span>Shipped across software, AI, and hardware</span></div><div><strong>CFO & CPO</strong><span>At venture-backed companies</span></div><div><strong>11 years at FactSet</strong><a href="/about/">Experience & résumé <span aria-hidden="true">↗</span></a></div></div>
   </section>
   <section id="work" className="portfolio-work section-shell">
    <div className="portfolio-heading"><h2>Selected work</h2><p>Business software, applied AI, and personal projects.</p></div><ProjectGallery/><p className="advisory-note">For work with your company, <a href="https://guiderail.io">GuideRail ↗</a> brings together finance, operations, and custom software.</p>
