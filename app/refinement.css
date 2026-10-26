@@ -38,9 +38,9 @@ h1,h2,h3,h4{text-wrap:balance}p{text-wrap:pretty}
 .preview-expand{position:absolute;bottom:12px;right:12px;padding:8px 12px;background:var(--stage);color:#f3f1e7;border-radius:4px;font-size:12px;opacity:0;transform:translateY(4px);transition:opacity .2s var(--motion),transform .2s var(--motion)}
 .preview-image:hover .preview-expand,.preview-image:focus-visible .preview-expand{opacity:1;transform:none}
 .project-preview figcaption{font-size:12px;line-height:1.6;color:#59634f;margin-top:12px;max-width:65ch}
-.feature-atlas{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr)}
-.feature-atlas .feature-copy{grid-column:2;grid-row:1}.feature-atlas .project-preview{grid-column:1;grid-row:1}
-.feature-atlas .preview-image img{aspect-ratio:16/10}
+.feature-reversed{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr)}
+.feature-reversed .feature-copy{grid-column:2;grid-row:1}.feature-reversed .project-preview{grid-column:1;grid-row:1}
+.feature-reversed .preview-image img{aspect-ratio:16/10}
 .technical-work{display:grid;grid-template-columns:1fr 2fr;gap:48px;border-top:1px solid #c9cfbe;padding:40px 0 24px}
 .technical-intro .eyebrow{font-size:12px;color:#59634f}.technical-intro h3{font:500 30px/1.2 var(--display);letter-spacing:-.04em;margin:16px 0}.technical-intro p{font-size:16px;line-height:1.6;color:#59634f;max-width:30ch}
 .technical-projects{display:grid;grid-template-columns:1fr 1fr;gap:32px}
@@ -55,15 +55,24 @@ h1,h2,h3,h4{text-wrap:balance}p{text-wrap:pretty}
 @media(min-width:1600px){.site-header,.social-rail{padding-left:calc((100% - var(--content-width))/2);padding-right:calc((100% - var(--content-width))/2)}}
 @media(max-width:1050px){
  .portfolio-hero{gap:40px 32px;grid-template-columns:1.3fr 1fr}.hero-heading h1{font-size:48px}.intro-description{font-size:20px}.intro-detail{font-size:14px}
- .featured-project{gap:32px;grid-template-columns:1fr 1.25fr}.feature-atlas{grid-template-columns:1.25fr 1fr}.feature-copy h3{font-size:40px}.feature-copy .feature-summary{font-size:20px}.technical-work{grid-template-columns:1fr;gap:16px}.technical-intro p{max-width:none}
+ .featured-project{gap:32px;grid-template-columns:1fr 1.25fr}.feature-reversed{grid-template-columns:1.25fr 1fr}.feature-copy h3{font-size:40px}.feature-copy .feature-summary{font-size:20px}.technical-work{grid-template-columns:1fr;gap:16px}.technical-intro p{max-width:none}
 }
 @media(max-width:700px){
  .social-rail>a{min-height:44px}.social-label{font-size:12px}.portfolio-hero{grid-template-columns:1fr;gap:32px;padding-top:40px}.hero-heading h1{font-size:clamp(36px,8.9vw,48px);line-height:1.12;margin-top:16px}.intro-eyebrow{font-size:12px;letter-spacing:.03em}
  .intro-description{display:none}.intro-detail{font-size:16px;max-width:42ch;margin-bottom:24px}.intro-links{gap:24px}.primary-action,.text-action{font-size:14px}
  .experience-strip{grid-template-columns:1fr;padding:24px 0 32px;gap:16px}.experience-strip>div{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:baseline}.experience-strip strong{font-size:16px}.experience-strip>div>span,.experience-strip a{font-size:12px}
  .portfolio-work{padding-top:40px}.portfolio-heading{margin-bottom:32px}.portfolio-heading h2{font-size:32px}.portfolio-heading>p{font-size:14px}
- .featured-project,.feature-atlas{grid-template-columns:1fr;gap:24px;padding:32px 0 40px}.feature-atlas .feature-copy,.feature-atlas .project-preview{grid-column:auto;grid-row:auto}.feature-copy h3{font-size:40px;margin:12px 0}.feature-copy .feature-summary{font-size:24px;margin-bottom:16px}.feature-copy>p{font-size:16px;margin-bottom:16px}.project-facts{margin:24px 0;gap:16px}.project-facts>div{display:grid;grid-template-columns:72px 1fr;gap:16px}.project-facts dt{margin:0}.project-facts dd{font-size:14px}.preview-toolbar{padding:8px 12px;gap:8px}.preview-controls button{min-height:44px;padding:8px 12px}.preview-image img{aspect-ratio:5/4}.feature-atlas .preview-image img{aspect-ratio:16/10}.preview-expand{opacity:1;transform:none}
+ .featured-project,.feature-reversed{grid-template-columns:1fr;gap:24px;padding:32px 0 40px}.feature-reversed .feature-copy,.feature-reversed .project-preview{grid-column:auto;grid-row:auto}.feature-copy h3{font-size:40px;margin:12px 0}.feature-copy .feature-summary{font-size:24px;margin-bottom:16px}.feature-copy>p{font-size:16px;margin-bottom:16px}.project-facts{margin:24px 0;gap:16px}.project-facts>div{display:grid;grid-template-columns:72px 1fr;gap:16px}.project-facts dt{margin:0}.project-facts dd{font-size:14px}.preview-toolbar{padding:8px 12px;gap:8px}.preview-controls button{min-height:44px;padding:8px 12px}.preview-image img{aspect-ratio:5/4}.feature-reversed .preview-image img{aspect-ratio:16/10}.preview-expand{opacity:1;transform:none}
  .technical-work{padding-top:32px}.technical-projects{grid-template-columns:1fr;gap:16px}.technical-project{padding:24px}.technical-intro h3{font-size:30px}.advisory-note{font-size:14px}.wide-link{font-size:14px}
  .editorial-row{grid-template-columns:1fr 80px;gap:16px}.editorial-row>img{width:80px;height:80px}.editorial-copy h3{font-size:24px}.editorial-copy>.eyebrow,.editorial-copy>.mono{font-size:12px}.portfolio-background{padding-top:40px;padding-bottom:40px}.portfolio-background p{font-size:16px}.newsletter p{font-size:14px}
 }
 @media(prefers-reduced-motion:reduce){.preview-expand,.preview-controls button,.technical-project{transition:none;transform:none}.primary-action:active,.preview-controls button:active{transform:none}}
+
+.supporting-work,.experiment-project{display:grid;grid-template-columns:1fr 2fr;gap:48px;border-top:1px solid #c9cfbe;padding:40px 0}
+.project-context{font-size:12px;color:#59634f;margin-top:auto}
+.supporting-work .technical-project:hover{background:#e9ebdf;border-color:transparent}
+.experiment-project .eyebrow{font-size:12px;color:#59634f;line-height:1.6}
+.experiment-project h3{font:500 30px/1.2 var(--display);letter-spacing:-.04em;margin:16px 0}
+.experiment-project p{font-size:16px;line-height:1.7;color:#59634f;margin:0 0 16px;max-width:65ch}
+@media(max-width:1050px){.supporting-work,.experiment-project{grid-template-columns:1fr;gap:16px}}
+@media(max-width:700px){.supporting-work,.experiment-project{padding:32px 0}}

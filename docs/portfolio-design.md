@@ -18,3 +18,10 @@ Atlas screenshots are the existing captures in `public/media/manual/jit-software
 ## Design reference
 
 Reviewed https://github.com/elayadesign/redesign-skill/blob/main/skills/redesign-existing-projects/SKILL.md for hierarchy, spacing, proof placement, and interaction-state auditing. Jeff's brief takes precedence over that skill's font substitutions, gradient text, floating navigation, artificial content entrances, and other prescriptive effects. No global skill was installed or project instructions replaced.
+
+
+## Piper-first local preview (2026-10-26)
+
+Piper and Jambr lead the portfolio. Bedrock and BlueTop are supporting descriptions without client names, screenshots, or unverified outcome claims. Atlas remains an experiment linked to the JIT software article.
+
+Piper screenshots show its actual React interface rendered in an isolated local copy with a generated fictional dataset and fictional company. No live API or client database was connected. The capture fixture intercepts fetch requests; unsupported endpoints return an error instead of reaching a backend. Prior-year hardcoded figures were removed from the capture copy. Only reviewed raster screenshots belong in public assets; the capture application does not. These figures illustrate the interface and are not customer results.
