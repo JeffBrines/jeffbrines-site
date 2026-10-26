@@ -72,3 +72,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Agent-readable public content
+
+Keep `/llms.txt` aligned with public background and project positioning. Article Markdown and indexes are generated from the same public loaders; do not maintain separate article copies. Project HTML, Markdown and JSON-LD share `lib/projects.ts`. Preserve screenshot caveats, beta labels, the 2024 résumé date, and Outdoor Pulse's separate byline. See `docs/agent-access.md` and run `node scripts/check-agent-access.mjs` against a local production server when changing these routes.

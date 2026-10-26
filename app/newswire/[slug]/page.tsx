@@ -1,3 +1,4 @@
+import {jsonLd,markdownUrl,newswireId} from '../../../lib/agent-content.mjs';
 import { notFound } from 'next/navigation';
 import { getNewswirePosts, getNewswirePost, summarizeNewswire, formatNewswireDate } from '../../../lib/newswire';
 import { siteUrl } from '../../../lib/content';
@@ -11,7 +12,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: post.title,
     description: post.summary,
-    alternates: { canonical: siteUrl + post.path },
+    alternates: { canonical: siteUrl + post.path, types:{'text/markdown':markdownUrl(post.path)} },
     openGraph: {
       type: 'article',
       title: post.title,
@@ -37,16 +38,21 @@ export default async function NewswirePostPage({ params }: { params: Promise<{ s
     '@context': 'https://schema.org',
     '@type': 'NewsArticle',
     headline: post.title,
+    description: post.summary,
+    inLanguage: 'en',
+    url: siteUrl + post.path,
     datePublished: post.date,
     author: {
-      '@type': 'Person',
-      name: 'Jeff Brines',
-      url: siteUrl + '/about/',
+      '@type': 'Organization',
+      '@id': newswireId,
+      name: 'Outdoor Pulse',
+      url: siteUrl + '/newswire/',
     },
     mainEntityOfPage: siteUrl + post.path,
     publisher: {
       '@type': 'Organization',
-      name: 'The Jeff Brines Outdoor Pulse',
+      '@id': newswireId,
+      name: 'Outdoor Pulse',
     },
   };
 
@@ -96,7 +102,7 @@ export default async function NewswirePostPage({ params }: { params: Promise<{ s
 
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }}
+        dangerouslySetInnerHTML={{ __html: jsonLd(schema) }}
       />
     </main>
   );

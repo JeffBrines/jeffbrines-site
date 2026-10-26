@@ -4,7 +4,7 @@ import type { NewswireSummary } from '../../lib/newswire';
 export const metadata = {
   title: 'The Jeff Brines Outdoor Pulse Newswire',
   description: 'Daily bike, ski/snow, and outdoor industry news briefs. Weekly deep dives on Mondays.',
-  alternates: { canonical: 'https://jeffbrines.com/newswire/' },
+  alternates: { canonical: 'https://jeffbrines.com/newswire/',types:{'text/markdown':'https://jeffbrines.com/newswire/index.md'} },
   openGraph: {
     title: 'The Jeff Brines Outdoor Pulse Newswire',
     description: 'Daily bike, ski/snow, and outdoor industry news briefs. Weekly deep dives on Mondays.',
