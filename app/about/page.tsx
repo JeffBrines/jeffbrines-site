@@ -8,7 +8,8 @@ export default function About(){return <main id="main" className="section-shell"
   <p>My background spans finance, operations, product, and engineering. I can work through the business case and build the software myself, staying involved from the initial diagnosis through deployment and use. The result has to make sense financially, fit the people using it, and hold up in production.</p>
   <p>I started GuideRail with my dad in late 2024, combining his decades of CFO experience with my work in operations and software.</p>
   <h2>What I'm building</h2>
-  <p>I also built <a href="https://www.jambr.co/">Jambr</a>, an operating system for general contractors. It's currently in beta and already serves as the operational backbone for several construction firms.</p>
+  <p>I built <a href="https://www.jambr.co/">Jambr</a> for my own work as a general contractor: jobs, bids, costs, schedules, and field notes connected in one system. It gives the team—and the AI tools they choose—the same project context to work from. It's in beta and already serves as the operational backbone for several construction firms.</p>
+  <p>Jambr also provides proven foundations for custom systems: records, permissions, workflows, and AI connections. I build around each business, from a stone shop’s customer intake and installation calendar to a civil contractor’s estimates and proposals.</p>
   <p>Other work includes financial software for AI agents, tools for evaluating AI systems, and <a href="/writing/jit-software-atlas/">Atlas</a>, a travel app I built so family could follow our trip to Italy. See the <a href="/projects/">projects page</a> for examples and source code.</p>
   <h2>Selected experience</h2>
   <p><strong>Prometheus · CPO.</strong> At the 8VC and Peter Thiel-backed fintech, I launched a marketplace that processed roughly $50 million in transaction volume and compressed development cycles from nine months to 12 weeks.</p>

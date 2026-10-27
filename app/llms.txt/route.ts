@@ -6,14 +6,14 @@ export function GET(){
 
 Jeff builds software and AI systems for companies through GuideRail, often replacing expensive SaaS tools and spreadsheet sprawl. His work includes FP&A and forecasting, internal applications, workflow automation, and data pipelines. He has served as CFO and CPO at venture-backed companies and spent 11 years at FactSet.
 
-Piper and Jambr are the lead portfolio examples. Piper's screenshots use a fictional company and generated demo figures, not client results. Jambr is in beta and used by several construction firms. Atlas is a personal JIT software experiment (Swift iOS, web, and MCP), not the primary business case study. The downloadable résumé is dated 2024; the About page and LinkedIn describe more recent work.
+Jambr is the lead portfolio example: connected operations for the trades, bringing jobs, bids, costs, schedules, and field notes into a shared system of record that people and their chosen AI can work with. Jeff uses it on his own builds and reuses its foundations for custom business systems. Piper follows as the financial software example. Piper's screenshots use a fictional company and generated demo figures, not client results. Jambr is in beta and used by several construction firms. Atlas is a personal JIT software experiment (Swift iOS, web, and MCP), not the primary business case study. The downloadable résumé is dated 2024; the About page and LinkedIn describe more recent work.
 
 The site serves full article bodies and project descriptions in HTML without requiring JavaScript. Markdown indexes and article versions are generated from the same public content on every build, including Substack imports. Each article includes its canonical URL, publication date, and source attribution. Outdoor Pulse has a separate byline and feed from Jeff's personal writing.
 
 ## Background and work
 
 - [About Jeff](https://jeffbrines.com/about/): Current work, career history, and the dated résumé.
-- [Projects in Markdown](https://jeffbrines.com/projects/index.md): Piper, Jambr, Bedrock, BlueTop, openfpa, benchrail, and Atlas; project context and screenshot caveats.
+- [Projects in Markdown](https://jeffbrines.com/projects/index.md): Jambr, Piper, Bedrock, BlueTop, openfpa, benchrail, and Atlas; project context and screenshot caveats.
 - [Contact](https://jeffbrines.com/contact/): Project and role inquiries. Email: jeff.brines@gmail.com.
 - [GuideRail](https://guiderail.io/): Jeff's advisory and software work.
 - [LinkedIn](https://www.linkedin.com/in/jeff-brines1/): Professional profile.

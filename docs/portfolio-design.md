@@ -25,3 +25,14 @@ Reviewed https://github.com/elayadesign/redesign-skill/blob/main/skills/redesign
 Piper and Jambr lead the portfolio. Bedrock and BlueTop are supporting descriptions without client names, screenshots, or unverified outcome claims. Atlas remains an experiment linked to the JIT software article.
 
 Piper screenshots show its actual React interface rendered in an isolated local copy with a generated fictional dataset and fictional company. No live API or client database was connected. The capture fixture intercepts fetch requests; unsupported endpoints return an error instead of reaching a backend. Prior-year hardcoded figures were removed from the capture copy. Only reviewed raster screenshots belong in public assets; the capture application does not. These figures illustrate the interface and are not customer results.
+
+
+## Jambr leads (2026-10-27)
+
+Reviewed the updated public landing page at https://www.jambr.co/. Jambr now leads the homepage, projects page, Markdown and agent guide. Its positioning is connected operations for the trades: shared records for work, money and decisions that both people and their chosen AI can use. The description explains Jeff's use on his own builds and reuse of those foundations in custom systems. No Palantir comparison or unsupported automation promises are published. Existing beta context remains.
+
+New assets copied unchanged from the public landing page:
+- Jobs: `/_next/static/immutable/media/henley-jobs-list.3f8aphmrq0gxc.png` — October 2026 Henley jobs view.
+- AI: `/_next/static/immutable/media/agent.2huoa12kunx3k.webp` — earlier public AI example, with scaled dollar figures. Its visible response references August; the source landing page labels its capture September, so the portfolio simply labels it an earlier example.
+
+Each screen carries its own caption; the jobs image is not incorrectly described as scaled demo data. No private Jambr connector records or client app data were accessed for these assets.
