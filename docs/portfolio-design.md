@@ -1,6 +1,6 @@
 # Portfolio presentation
 
-The homepage and Projects page share two substantial product features (Jambr and Atlas) and two concise technical projects (openfpa and benchrail). The screenshot picker is the only new client component. It has explicit button labels and pressed states, keyboard activation, stable image frames, and full-size image links. There are no autoplay previews, scroll reveals, or added dependencies.
+The homepage and Projects page share two substantial project features (Jambr and Piper), supporting business systems (Bedrock and BlueTop), two concise technical projects (openfpa and benchrail), and Atlas as a personal experiment. The screenshot picker is the only new client component. It has explicit button labels and pressed states, keyboard activation, stable image frames, and full-size image links. There are no autoplay previews, scroll reveals, or added dependencies.
 
 The layout uses the existing Space Grotesk, warm neutral backgrounds, dark green, and lime accent. `app/refinement.css` holds the scoped presentation changes after the existing base styles. Keep article text and URLs unchanged.
 
@@ -36,3 +36,10 @@ New assets copied unchanged from the public landing page:
 - AI: `/_next/static/immutable/media/agent.2huoa12kunx3k.webp` — earlier public AI example, with scaled dollar figures. Its visible response references August; the source landing page labels its capture September, so the portfolio simply labels it an earlier example.
 
 Each screen carries its own caption; the jobs image is not incorrectly described as scaled demo data. No private Jambr connector records or client app data were accessed for these assets.
+
+
+## Custom solution framing (2026-10-28)
+
+Reviewed the current landing-page source and positioning notes in the Jambr checkout (`BidBuddy/app/page.tsx` and `docs/brand/public-identity.md`, repository `JeffBrines/bidboard`). That checkout contains ongoing landing-page edits and was read only. Jeff clarified that Piper started his shift toward cSaaS (Custom Software as a Solution).
+
+Jambr stays first; its construction description and own-instance screenshots remain. Piper explains the origin of the broader professional direction. The shared portfolio introduction explains that each engagement begins with the business's needs; reusable records, permissions, financial logic, workflows and AI connections accelerate delivery and leave more time for business-specific work and testing. The examples are not a fixed package every client must adopt. Existing Jambr may already fit a GC; gaps are scoped individually. No universal cost, speed or quality guarantee is added. About, the agent guide, project Markdown and structured data carry the same distinction.

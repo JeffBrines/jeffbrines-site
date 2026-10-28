@@ -1,3 +1,4 @@
+import {serviceApproach} from '../../lib/projects';
 export const dynamic='force-static';
 export function GET(){
  return new Response(`# Jeff Brines
@@ -6,7 +7,15 @@ export function GET(){
 
 Jeff builds software and AI systems for companies through GuideRail, often replacing expensive SaaS tools and spreadsheet sprawl. His work includes FP&A and forecasting, internal applications, workflow automation, and data pipelines. He has served as CFO and CPO at venture-backed companies and spent 11 years at FactSet.
 
-Jambr is the lead portfolio example: connected operations for the trades, bringing jobs, bids, costs, schedules, and field notes into a shared system of record that people and their chosen AI can work with. Jeff uses it on his own builds and reuses its foundations for custom business systems. Piper follows as the financial software example. Piper's screenshots use a fictional company and generated demo figures, not client results. Jambr is in beta and used by several construction firms. Atlas is a personal JIT software experiment (Swift iOS, web, and MCP), not the primary business case study. The downloadable résumé is dated 2024; the About page and LinkedIn describe more recent work.
+${serviceApproach.title}
+
+${serviceApproach.description}
+
+${serviceApproach.foundation}
+
+Piper started Jeff’s shift toward cSaaS (Custom Software as a Solution): custom systems built around each business’s needs using proven reusable components. The portfolio shows examples of that work, not a fixed product every client must adopt.
+
+Jambr is the lead portfolio example: connected operations for the trades, bringing jobs, bids, costs, schedules, and field notes into a shared system of record that people and their chosen AI can work with. Its screenshots show Jeff’s own instance, used on his builds. For another general contractor, the existing system may fit; gaps are addressed through scoped customization. Piper follows as the financial software example and the origin of his cSaaS direction. Piper's screenshots use a fictional company and generated demo figures, not client results. Jambr is in beta and used by several construction firms. Atlas is a personal JIT software experiment (Swift iOS, web, and MCP), not the primary business case study. The downloadable résumé is dated 2024; the About page and LinkedIn describe more recent work.
 
 The site serves full article bodies and project descriptions in HTML without requiring JavaScript. Markdown indexes and article versions are generated from the same public content on every build, including Substack imports. Each article includes its canonical URL, publication date, and source attribution. Outdoor Pulse has a separate byline and feed from Jeff's personal writing.
 
