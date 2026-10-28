@@ -71,6 +71,8 @@ h1,h2,h3,h4{text-wrap:balance}p{text-wrap:pretty}
 .supporting-work,.experiment-project{display:grid;grid-template-columns:1fr 2fr;gap:48px;border-top:1px solid #c9cfbe;padding:40px 0}
 .project-context{font-size:12px;color:#59634f;margin-top:auto}
 .approach-copy p{font-size:16px;line-height:1.7;color:#59634f;margin:0 0 16px;max-width:70ch}.approach-copy p:last-child{margin-bottom:0}
+.newswire-purpose{display:grid;grid-template-columns:1fr 2fr;gap:48px;border-top:1px solid #c9cfbe;border-bottom:1px solid #c9cfbe;padding:32px 0;margin-bottom:32px}.newswire-purpose h2{font:500 26px/1.25 var(--display);letter-spacing:-.03em;margin:0}.newswire-purpose p{font-size:16px;line-height:1.7;color:#59634f;max-width:70ch;margin:0 0 16px}.newswire-purpose .newswire-purpose-signature{font-size:14px;margin:0;color:var(--ink)}
+@media(max-width:700px){.newswire-purpose{grid-template-columns:1fr;gap:20px;padding:24px 0}}
 .supporting-work .technical-project:hover{background:#e9ebdf;border-color:transparent}
 .experiment-project .eyebrow{font-size:12px;color:#59634f;line-height:1.6}
 .experiment-project h3{font:500 30px/1.2 var(--display);letter-spacing:-.04em;margin:16px 0}

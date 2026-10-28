@@ -1,13 +1,14 @@
 import { getNewswirePosts, summarizeNewswire, shortNewswireDate } from '../../lib/newswire';
 import type { NewswireSummary } from '../../lib/newswire';
+import { newswireDescription, newswirePurpose } from '../../lib/newswire-about';
 
 export const metadata = {
   title: 'The Jeff Brines Outdoor Pulse Newswire',
-  description: 'Daily bike, ski/snow, and outdoor industry news briefs. Weekly deep dives on Mondays.',
+  description: newswireDescription,
   alternates: { canonical: 'https://jeffbrines.com/newswire/',types:{'text/markdown':'https://jeffbrines.com/newswire/index.md'} },
   openGraph: {
     title: 'The Jeff Brines Outdoor Pulse Newswire',
-    description: 'Daily bike, ski/snow, and outdoor industry news briefs. Weekly deep dives on Mondays.',
+    description: newswireDescription,
   },
 };
 
@@ -69,6 +70,11 @@ export default async function NewswirePage() {
             RSS FEED ↗
           </a>
         </div>
+
+        <section id="why" className="newswire-purpose" aria-labelledby="newswire-purpose-heading">
+          <h2 id="newswire-purpose-heading">Why I publish this</h2>
+          <div>{newswirePurpose.map(paragraph=><p key={paragraph}>{paragraph}</p>)}<p className="newswire-purpose-signature">— Jeff Brines</p></div>
+        </section>
 
         {posts.length > 0 ? (
           <>

@@ -36,7 +36,7 @@ The site serves full article bodies and project descriptions in HTML without req
 
 ## Optional
 
-- [Outdoor Pulse index in Markdown](https://jeffbrines.com/newswire/index.md): Daily briefs and weekly deep dives, attributed to Outdoor Pulse.
+- [Outdoor Pulse index in Markdown](https://jeffbrines.com/newswire/index.md): Jeff made his outdoor-industry business intelligence wire public so others can follow what matters on the business side. Includes his explanation of why he publishes it. Daily briefs and weekly deep dives retain the Outdoor Pulse byline.
 - [Outdoor Pulse RSS](https://jeffbrines.com/newswire/feed.xml): Separate newswire feed.
 - [Photography](https://jeffbrines.com/photography/): Personal photography.
 - [Sitemap](https://jeffbrines.com/sitemap.xml): Canonical public page URLs.

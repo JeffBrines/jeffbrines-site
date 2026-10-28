@@ -2,6 +2,7 @@ export const dynamic = 'force-static';
 
 import { getNewswirePosts } from '../../../lib/newswire';
 import { siteUrl } from '../../../lib/content';
+import { newswireDescription } from '../../../lib/newswire-about';
 
 const escape = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -14,7 +15,7 @@ export async function GET() {
   <channel>
     <title>The Jeff Brines Outdoor Pulse Newswire</title>
     <link>${siteUrl}/newswire/</link>
-    <description>Daily bike, ski/snow, and outdoor industry news briefs. Weekly deep dives on Mondays.</description>
+    <description>${escape(newswireDescription)}</description>
     <language>en-us</language>
     <atom:link href="${siteUrl}/newswire/feed.xml" rel="self" type="application/rss+xml"/>
     ${posts
